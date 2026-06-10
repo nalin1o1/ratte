@@ -1,0 +1,10 @@
+cradle:
+  cabal:
+    - path: "./src"
+      component: "lib:mlir-quickcheck"
+    - path: "./test"
+      component: "mlir-quickcheck-test"
+    - path: "./app/Fuzzer"
+      component: "mlir-quickcheck:exe:mlir-quickcheck"
+    - path: "./app/Interpreter"
+      component: "mlir-quickcheck:exe:ref-interpreter"
